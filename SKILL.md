@@ -20,7 +20,7 @@ Triggered by `/great-design` with a one-line brief, by a description of the surf
 
 A new page, surface or demo people will judge by eye; any restyle; "looks generic", "AI slop", "world-class", "options"; any surface that has not been through the critic loop, however good it looks to you.
 
-Neighbours: `frontend-design` gives aesthetic vocabulary, load it only when no design system governs the surface (it contradicts a system on every axis). `/design-shotgun` renders options for a user to choose. `make-interfaces-feel-better` once before the first critic round; `emil-design-eng` for motion. `/design-review` and `/web-design-guidelines` stay the pre-push gates and still run after the loop.
+Neighbours: `frontend-design` gives aesthetic vocabulary, load it only when no design system governs the surface (it contradicts a system on every axis). `/design-shotgun` renders options for a user to choose; for one component, name `/variant` to them (they run it: three versions behind a picker in the real page). Once before the first critic round, run `make-interfaces-feel-better`, then `break-ui` (a dev-only toggle of realistic worst-case data, never page content). `emil-design-eng` for motion, plus `choreograph` when several elements move together. When a round scores the same as the one before it, add `impeccable critique`: a rubric-scored opinion, not a critic round, adjudicated against the brief like any critic; its hook stays off. When the user corrects the design, apply it, then name `/learn-taste` to them (they run it), so the correction becomes a written rule the next brief and critic inherit. `/design-review` and `/web-design-guidelines` stay the pre-push gates and still run after the loop.
 
 ## Stage 1: Discover
 
