@@ -27,7 +27,7 @@ npm i -g playwright && npx playwright install chromium
 
 On Linux add `--with-deps` to the install command so Chromium's system libraries come along. If Playwright is not found, `shoot.cjs` exits with code 2 and prints the global command. Chromium runs sandboxed, so it will not start in a Linux container that lacks unprivileged user namespaces (Docker's default seccomp profile); enable them or run outside the container. Update with `git -C ~/.claude/skills/great-design pull`; uninstall by deleting the directory.
 
-**Optional companions.** The skill runs alone. When installed, it uses Anthropic's `frontend-design` for aesthetic vocabulary where no design system governs the surface, gstack's `/design-shotgun` to render directions when the user will choose, `make-interfaces-feel-better` for a polish pass before the first critic round, and `emil-design-eng` for motion; gstack's `/design-review` and Vercel's `/web-design-guidelines` stay the pre-push gates. The critic loop and the screenshot helper are self-contained.
+**Optional companions.** The skill runs alone. When installed, it uses Anthropic's `frontend-design` for aesthetic vocabulary where no design system governs the surface, gstack's `/design-shotgun` to render directions when the user will choose, `make-interfaces-feel-better` for a polish pass before the first critic round, and `emil-design-eng` for motion. It also names `break-ui`, `choreograph`, `variant`, `learn-taste` and `impeccable critique`: the Neighbours paragraph in `SKILL.md` says when each applies. gstack's `/design-review` and Vercel's `/web-design-guidelines` stay the pre-push gates. The critic loop and the screenshot helper are self-contained.
 
 ## How to use
 
